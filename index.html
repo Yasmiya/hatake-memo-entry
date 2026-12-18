@@ -5,10 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>はたけメモ</title>
 <style>
-  :root { --gas-banner: 62px; }
-  @media (max-width: 480px) {
-    :root { --gas-banner: 82px; }
-  }
   html, body {
     margin: 0;
     padding: 0;
@@ -18,11 +14,9 @@
   }
   iframe {
     position: fixed;
-    left: 0;
-    /* GAS上部の青帯（警告バナー）の分だけ上にずらして隠す */
-    top: calc(-1 * var(--gas-banner));
+    inset: 0;
     width: 100%;
-    height: calc(100dvh + var(--gas-banner));
+    height: 100dvh;
     border: 0;
     display: block;
   }
